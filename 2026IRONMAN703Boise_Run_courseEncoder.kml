@@ -1,0 +1,732 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2" xmlns:kml="http://www.opengis.net/kml/2.2" xmlns:atom="http://www.w3.org/2005/Atom">
+  <Document>
+    <Schema name="CourseData" id="courseDataSchema">
+      <SimpleField type="float" name="distance"/>
+      <SimpleField type="integer" name="lap"/>
+      <SimpleField type="string" name="segmentID"/>
+      <SimpleField type="string" name="direction"/>
+      <SimpleField type="float" name="bearing"/>
+      <SimpleField type="float" name="grade"/>
+      <SimpleField type="float" name="latitude"/>
+      <SimpleField type="float" name="longitude"/>
+      <SimpleField type="string" name="cleanSegmentID"/>
+      <SimpleField type="string" name="cleanDirection"/>
+      <SimpleField type="integer" name="cleanSegmentNumber"/>
+      <SimpleField type="int" name="projectedArrivalTime_MPRO"/>
+      <SimpleField type="int" name="projectedArrivalTime_FPRO"/>
+    </Schema>
+    <Placemark>
+      <name>Course LineString</name>
+      <LineString>
+        <coordinates>-116.20476,43.60814,820.2399999999999 -116.20488,43.60799,820.2399999999999 -116.20493,43.60774,819.93 -116.20507,43.60758,820 -116.20511,43.60739,820.2000000000002 -116.20517,43.60731,820.2000000000002 -116.20528,43.60723,820.51 -116.20596,43.60767,820.23 -116.20681,43.60817,820.5699999999999 -116.20721,43.60846,820.5399999999998 -116.20739,43.60869,820.28 -116.20757,43.6088,820.1399999999999 -116.20771,43.609,819.9499999999999 -116.20833,43.60929,819.46 -116.20842,43.60941,819.7500000000001 -116.2086,43.60961,819.7899999999998 -116.20881,43.60977,819.71 -116.20923,43.60986,819.24 -116.20955,43.61004,819.21 -116.20978,43.61029,819.81 -116.21052,43.61058,819.61 -116.21145,43.610905,819.49 -116.21238,43.61123,819.39 -116.21285,43.61138,819.55 -116.21317,43.61151,819.39 -116.21384,43.61164,818.3999999999999 -116.21457,43.6119,818.08 -116.215,43.61196,818.2299999999999 -116.21514,43.612,818.2299999999999 -116.21538,43.61212,818.27 -116.21607,43.61238,818.07 -116.2167,43.6125,818.0499999999998 -116.21692,43.61258,818.1799999999998 -116.21779,43.61298,817.99 -116.21827,43.61331,817.9799999999999 -116.21863,43.6134,817.9599999999999 -116.21876,43.61354,818.0100000000001 -116.21882,43.61377,818.02 -116.21886,43.61382,817.9400000000002 -116.21905,43.61392,817.9299999999998 -116.2193,43.61411,817.7099999999999 -116.21943,43.61412,817.5899999999999 -116.21961,43.61429,817.4599999999999 -116.21975,43.61437,817.3 -116.21997,43.61445,817.1899999999999 -116.22012,43.61455,817.13 -116.22046,43.61471,817.1 -116.22061,43.61506,816.8199999999999 -116.22076,43.61526,816.45 -116.22078,43.61549,817.08 -116.22112,43.61582,818.84 -116.221873,43.615327,819.3300000000002 -116.222627,43.614833,819.18 -116.22338,43.61434,818.45 -116.22325,43.61426,818.08 -116.2232,43.61425,818.08 -116.22315,43.61427,817.25 -116.22267,43.61458,816.69 -116.22257,43.61463,816.71 -116.22239,43.6146,816.71 -116.22149,43.61407,816.7399999999999 -116.22077,43.61385,816.8 -116.22036,43.61355,816.85 -116.22041,43.61351,816.7900000000001 -116.22029,43.6134,816.7900000000001 -116.2202,43.61327,816.8099999999998 -116.22,43.61264,816.68 -116.21988,43.61261,816.68 -116.21976,43.61254,816.7 -116.21955,43.61253,816.7900000000001 -116.2194,43.6125,816.93 -116.21918,43.6124,816.9899999999999 -116.2189,43.61232,817.1 -116.21871,43.61214,817.1 -116.21845,43.61208,817.21 -116.21837,43.61204,817.21 -116.21823,43.61192,817.22 -116.21791,43.61172,817.4 -116.21721,43.61154,817.5 -116.217,43.61143,817.62 -116.21679,43.61116,817.64 -116.21661,43.61099,817.54 -116.21639,43.61083,817.52 -116.21624,43.61077,817.5899999999999 -116.21611,43.61078,817.55 -116.21551,43.61087,817.6600000000001 -116.21524,43.61083,817.8 -116.21509,43.61078,817.8 -116.21482,43.61056,817.8799999999999 -116.21459,43.61023,818.22 -116.21457,43.61014,818.2799999999999 -116.21411,43.61024,818.34 -116.21384,43.61038,818.37 -116.21372,43.61046,818.49 -116.21344,43.61057,818.66 -116.21315,43.61064,818.7999999999998 -116.21299,43.61063,818.8499999999999 -116.21278,43.61057,818.8499999999999 -116.21223,43.61037,819.0499999999998 -116.21213,43.6103,819.0499999999998 -116.21178,43.61019,819.14 -116.21156,43.61006,819.07 -116.21115,43.60992,819.3499999999999 -116.21062,43.60958,819.93 -116.21021,43.60938,820.0199999999999 -116.20998,43.60917,820.03 -116.20929,43.6088,819.19 -116.20897,43.6086,819.4999999999999 -116.20882,43.60844,819.4499999999999 -116.20861,43.60833,819.56 -116.20852,43.60821,819.7899999999998 -116.20821,43.60801,820.03 -116.20811,43.60789,820.55 -116.208,43.60779,820.78 -116.20721,43.60723,821.22 -116.20636,43.60666,821.45 -116.20625,43.60656,821.45 -116.20547,43.60605,821.5600000000001 -116.20524,43.60585,821.62 -116.20493,43.60572,821.74 -116.20445,43.60541,821.74 -116.20398,43.60517,822.12 -116.20363,43.60503,822.1800000000001 -116.20323,43.60491,821.9799999999999 -116.20265,43.60481,822.08 -116.20206,43.60478,822.22 -116.20175,43.60478,822.22 -116.20093,43.60488,822.16 -116.19975,43.60502,822.42 -116.19857,43.60516,822.81 -116.19835,43.60516,822.81 -116.19757,43.6051,823.09 -116.19722,43.60502,823.09 -116.19639,43.604687,823.26 -116.19556,43.604353,823.4999999999999 -116.19473,43.60402,823.6999999999999 -116.19472,43.60402,823.6999999999999 -116.19442,43.60385,823.8 -116.19436,43.6038,823.8500000000001 -116.19412,43.60369,823.76 -116.19382,43.60351,822.8499999999999 -116.19324,43.60307,822.72 -116.19299,43.60275,823.4999999999999 -116.19275,43.60261,823.58 -116.19225,43.602245,823.66 -116.19175,43.60188,823.63 -116.19095,43.60136,823.7500000000001 -116.19053,43.60142,823.1699999999998 -116.19038,43.60137,822.97 -116.18953,43.60078,823.1499999999999 -116.18926,43.60055,823.43 -116.18908,43.60046,823.7500000000001 -116.18899,43.60033,823.7500000000001 -116.1889,43.60012,824.1 -116.18881,43.60005,824.1 -116.1881,43.59961,823.6999999999999 -116.18787,43.5995,824.0699999999999 -116.18788,43.59951,824.0699999999999 -116.18742,43.5994,824.68 -116.18648,43.59937,825.42 -116.18596,43.5994,825.6899999999999 -116.18513,43.59957,825.82 -116.18479,43.59972,825.8 -116.18451,43.59992,825.83 -116.18429,43.6001,825.82 -116.18411,43.60031,825.73 -116.18375,43.60057,825.85 -116.18324,43.6008,826.37 -116.18304,43.60092,826.42 -116.18263,43.60101,826.6 -116.18228,43.60105,826.71 -116.18187,43.60106,826.6499999999999 -116.18142,43.60104,826.7999999999998 -116.18111,43.60096,826.8499999999999 -116.18075,43.60082,827.43 -116.18041,43.60066,827.5999999999999 -116.17999,43.60055,827.4499999999999 -116.17959,43.6005,827.1699999999998 -116.17905,43.60032,827.71 -116.17861,43.60012,827.81 -116.17802,43.59966,827.54 -116.17749,43.59934,827.5199999999999 -116.17699,43.59893,827.56 -116.17651,43.59836,828.15 -116.17638,43.59817,828.15 -116.1764,43.59812,828.15 -116.17627,43.59798,828.25 -116.17561,43.59851,828.1 -116.17551,43.59864,827.8699999999999 -116.17542,43.59882,827.8699999999999 -116.17539,43.59909,827.5999999999999 -116.17533,43.59925,827.5999999999999 -116.17525,43.59932,827.46 -116.17515,43.59938,827.43 -116.17507,43.59942,827.47 -116.17457,43.59943,827.9200000000001 -116.17439,43.59948,827.94 -116.17356,43.59956,827.6199999999999 -116.17338,43.59962,827.6199999999999 -116.17328,43.59972,827.47 -116.17324,43.59985,827.48 -116.17332,43.60006,827.6999999999999 -116.17355,43.60036,827.84 -116.17354,43.60046,827.9699999999999 -116.17345,43.60052,828.08 -116.17309,43.6006,828.18 -116.17283,43.60057,828.19 -116.17247,43.60062,828.26 -116.17229,43.60062,828.3699999999999 -116.17167,43.6005,828.5 -116.17229,43.60062,828.26 -116.17247,43.60062,828.26 -116.17283,43.60057,828.19 -116.17309,43.6006,828.19 -116.17346,43.60062,828.1399999999999 -116.17385,43.60058,827.9 -116.17431,43.6006,827.82 -116.17463,43.60065,827.83 -116.17487,43.6007,827.7699999999999 -116.17542,43.60089,827.38 -116.1761,43.60122,827.51 -116.17634,43.60137,827.5199999999999 -116.17646,43.60142,827.39 -116.17659,43.60138,827.39 -116.17695,43.60098,827.32 -116.17704,43.60092,827.3699999999999 -116.17711,43.60089,827.3699999999999 -116.17744,43.60082,827.47 -116.178187,43.601157,827.32 -116.178933,43.601493,827.24 -116.17968,43.60183,827.23 -116.18022,43.6021,826.99 -116.1803,43.60205,826.99 -116.18076,43.60196,826.81 -116.1817,43.60205,826.7 -116.18215,43.60192,826.6499999999999 -116.18254,43.60196,826.6 -116.18268,43.60194,826.6 -116.18296,43.60172,826.6 -116.18317,43.60168,826.4799999999999 -116.18363,43.60147,826.4999999999999 -116.18389,43.60134,826.47 -116.18424,43.60113,826.27 -116.18436,43.60103,826.27 -116.18478,43.60063,826.19 -116.18505,43.60047,826.16 -116.1852,43.60044,826.16 -116.18576,43.60025,825.74 -116.18604,43.60024,825.65 -116.18635,43.60027,825.62 -116.18634,43.60026,825.62 -116.18675,43.60038,825.56 -116.18708,43.60053,825.4399999999999 -116.18734,43.60058,825.28 -116.18765,43.60067,824.5699999999999 -116.18801,43.60082,824.6200000000001 -116.18818,43.60097,824.9399999999999 -116.18837,43.60109,825 -116.18909,43.60138,824.5399999999998 -116.18945,43.60159,824.4699999999999 -116.19002,43.60186,824.08 -116.19024,43.60201,824.1 -116.19047,43.60221,824.35 -116.19061,43.6023,824.35 -116.19078,43.60236,824.45 -116.19105,43.60265,824.41 -116.19123,43.60277,824.35 -116.19137,43.60293,824.19 -116.19163,43.6031,824.2199999999999 -116.19204,43.60342,824.1 -116.19266,43.604,824.05 -116.19298,43.60423,823.2499999999999 -116.19315,43.60427,823.09 -116.19368,43.60467,823.0500000000001 -116.19409,43.60489,823.48 -116.19416,43.60497,823.6199999999999 -116.19432,43.60507,823.71 -116.19463,43.60518,823.63 -116.19544,43.6054,823.65 -116.19564,43.6055,823.6199999999999 -116.19632,43.605715,823.54 -116.197,43.60593,823.43 -116.19751,43.60604,823.36 -116.19804,43.6061,823.11 -116.19835,43.60611,823.09 -116.19884,43.60609,823.06 -116.199535,43.60603,822.86 -116.20023,43.60597,822.62 -116.20054,43.60597,822.2299999999999 -116.20116,43.6061,821.6600000000001 -116.20197,43.60633,821.32 -116.20226,43.60636,821.32 -116.20273,43.60632,821.13 -116.20305,43.60625,821.12 -116.20323,43.60624,821.1400000000001 -116.20351,43.60626,821.03 -116.20367,43.60629,821.03 -116.20403,43.60639,820.8899999999999 -116.20461,43.60669,820.8399999999999 -116.20528,43.60723,820.46 -116.20596,43.60767,820.23 -116.20681,43.60817,820.5699999999999 -116.20721,43.60846,820.5399999999998 -116.20739,43.60869,820.28 -116.20757,43.6088,820.1399999999999 -116.20771,43.609,819.38 -116.20833,43.60929,819.46 -116.20842,43.60941,819.7500000000001 -116.2086,43.60961,819.7899999999998 -116.20881,43.60977,819.71 -116.20923,43.60986,819.13 -116.20955,43.61004,819.21 -116.20978,43.61029,819.81 -116.21052,43.61058,819.5999999999999 -116.21145,43.610905,819.49 -116.21238,43.61123,819.39 -116.21285,43.61138,819.55 -116.21317,43.61151,819.39 -116.21384,43.61164,818.26 -116.21457,43.6119,818.08 -116.215,43.61196,818.2299999999999 -116.21514,43.612,818.2299999999999 -116.21538,43.61212,818.27 -116.21607,43.61238,818.07 -116.2167,43.6125,818.0499999999998 -116.21692,43.61258,818.1799999999998 -116.21779,43.61298,817.99 -116.21827,43.61331,817.9799999999999 -116.21863,43.6134,817.9599999999999 -116.21876,43.61354,818.0100000000001 -116.21882,43.61377,817.9400000000002 -116.21886,43.61382,817.9400000000002 -116.21905,43.61392,817.89 -116.2193,43.61411,817.7099999999999 -116.21943,43.61412,817.57 -116.21961,43.61429,817.4599999999999 -116.21975,43.61437,817.3 -116.21997,43.61445,817.13 -116.22012,43.61455,817.13 -116.22046,43.61471,817.1 -116.22061,43.61506,816.8199999999999 -116.22076,43.61526,816.65 -116.22078,43.61549,817.6 -116.22112,43.61582,818.84 -116.221873,43.615327,819.3300000000002 -116.222627,43.614833,819.18 -116.22338,43.61434,818.45 -116.22325,43.61426,818.08 -116.2232,43.61425,818.08 -116.22315,43.61427,817.25 -116.22267,43.61458,816.69 -116.22257,43.61463,816.71 -116.22239,43.6146,816.71 -116.22149,43.61407,816.7399999999999 -116.22077,43.61385,816.8 -116.22036,43.61355,816.85 -116.22041,43.61351,816.7900000000001 -116.22029,43.6134,816.7900000000001 -116.2202,43.61327,816.8099999999998 -116.22,43.61264,816.68 -116.21988,43.61261,816.68 -116.21976,43.61254,816.7 -116.21955,43.61253,816.7900000000001 -116.2194,43.6125,816.93 -116.21918,43.6124,816.9899999999999 -116.2189,43.61232,817.1 -116.21871,43.61214,817.1 -116.21845,43.61208,817.21 -116.21837,43.61204,817.21 -116.21823,43.61192,817.22 -116.21791,43.61172,817.4 -116.21721,43.61154,817.5 -116.217,43.61143,817.62 -116.21679,43.61116,817.64 -116.21661,43.61099,817.54 -116.21639,43.61083,817.52 -116.21624,43.61077,817.5899999999999 -116.21611,43.61078,817.55 -116.21551,43.61087,817.6600000000001 -116.21524,43.61083,817.8 -116.21509,43.61078,817.8 -116.21482,43.61056,817.8799999999999 -116.21459,43.61023,818.22 -116.21457,43.61014,818.2799999999999 -116.21411,43.61024,818.34 -116.21384,43.61038,818.37 -116.21372,43.61046,818.49 -116.21344,43.61057,818.66 -116.21315,43.61064,818.7999999999998 -116.21299,43.61063,818.8499999999999 -116.21278,43.61057,818.8499999999999 -116.21223,43.61037,819.0499999999998 -116.21213,43.6103,819.0499999999998 -116.21178,43.61019,819.14 -116.21156,43.61006,819.07 -116.21115,43.60992,819.3499999999999 -116.21062,43.60958,819.93 -116.21021,43.60938,820.0199999999999 -116.20998,43.60917,820.03 -116.20929,43.6088,819.19 -116.20897,43.6086,819.4999999999999 -116.20882,43.60844,819.4499999999999 -116.20861,43.60833,819.56 -116.20852,43.60821,819.7899999999998 -116.20821,43.60801,820.03 -116.20811,43.60789,820.55 -116.208,43.60779,820.78 -116.20721,43.60723,821.22 -116.20636,43.60666,821.45 -116.20625,43.60656,821.45 -116.20547,43.60605,821.5600000000001 -116.20524,43.60585,821.62 -116.20493,43.60572,821.74 -116.20445,43.60541,821.74 -116.20398,43.60517,822.12 -116.20363,43.60503,822.1800000000001 -116.20323,43.60491,821.9799999999999 -116.20265,43.60481,822.08 -116.20206,43.60478,822.22 -116.20175,43.60478,822.22 -116.20093,43.60488,822.16 -116.19975,43.60502,822.42 -116.19857,43.60516,822.81 -116.19835,43.60516,822.81 -116.19757,43.6051,823.09 -116.19722,43.60502,823.09 -116.19639,43.604687,823.26 -116.19556,43.604353,823.4999999999999 -116.19473,43.60402,823.6999999999999 -116.19472,43.60402,823.6999999999999 -116.19442,43.60385,823.8 -116.19436,43.6038,823.8500000000001 -116.19412,43.60369,823.76 -116.19382,43.60351,822.8499999999999 -116.19324,43.60307,822.72 -116.19299,43.60275,823.4999999999999 -116.19275,43.60261,823.58 -116.19225,43.602245,823.66 -116.19175,43.60188,823.63 -116.19095,43.60136,823.7500000000001 -116.19053,43.60142,823.1699999999998 -116.19038,43.60137,822.97 -116.18953,43.60078,823.1499999999999 -116.18926,43.60055,823.43 -116.18908,43.60046,823.7500000000001 -116.18899,43.60033,823.7500000000001 -116.1889,43.60012,824.1 -116.18881,43.60005,824.1 -116.1881,43.59961,823.6999999999999 -116.18787,43.5995,824.0699999999999 -116.18788,43.59951,824.0699999999999 -116.18742,43.5994,824.68 -116.18648,43.59937,825.42 -116.18596,43.5994,825.6899999999999 -116.18513,43.59957,825.82 -116.18479,43.59972,825.8 -116.18451,43.59992,825.83 -116.18429,43.6001,825.82 -116.18411,43.60031,825.73 -116.18375,43.60057,825.85 -116.18324,43.6008,826.37 -116.18304,43.60092,826.42 -116.18263,43.60101,826.6 -116.18228,43.60105,826.71 -116.18187,43.60106,826.6499999999999 -116.18142,43.60104,826.7999999999998 -116.18111,43.60096,826.8499999999999 -116.18075,43.60082,827.43 -116.18041,43.60066,827.5999999999999 -116.17999,43.60055,827.4499999999999 -116.17959,43.6005,827.1699999999998 -116.17905,43.60032,827.71 -116.17861,43.60012,827.81 -116.17802,43.59966,827.54 -116.17749,43.59934,827.5199999999999 -116.17699,43.59893,827.56 -116.17651,43.59836,828.15 -116.17638,43.59817,828.15 -116.1764,43.59812,828.15 -116.17627,43.59798,828.25 -116.17561,43.59851,828.1 -116.17551,43.59864,827.8699999999999 -116.17542,43.59882,827.8699999999999 -116.17539,43.59909,827.5999999999999 -116.17533,43.59925,827.5999999999999 -116.17525,43.59932,827.46 -116.17515,43.59938,827.43 -116.17507,43.59942,827.47 -116.17457,43.59943,827.9200000000001 -116.17439,43.59948,827.94 -116.17356,43.59956,827.6199999999999 -116.17338,43.59962,827.4999999999999 -116.17329,43.59971,827.4999999999999 -116.17324,43.59985,827.48 -116.17332,43.60006,827.6999999999999 -116.17355,43.60036,827.84 -116.17354,43.60046,827.9699999999999 -116.17345,43.60052,828.08 -116.17309,43.6006,828.18 -116.17346,43.60062,828.1399999999999 -116.17385,43.60058,827.9 -116.17431,43.6006,827.82 -116.17487,43.6007,827.7699999999999 -116.17542,43.60089,827.38 -116.1761,43.60122,827.53 -116.17634,43.60137,827.5199999999999 -116.17646,43.60142,827.39 -116.17659,43.60138,827.39 -116.17695,43.60098,827.32 -116.17704,43.60092,827.3699999999999 -116.17711,43.60089,827.3699999999999 -116.17744,43.60082,827.47 -116.178187,43.601157,827.32 -116.178933,43.601493,827.24 -116.17968,43.60183,827.23 -116.18022,43.6021,827.0799999999999 -116.1803,43.60205,826.99 -116.18076,43.60196,826.81 -116.1817,43.60205,826.7 -116.18215,43.60192,826.6499999999999 -116.18254,43.60196,826.6 -116.18268,43.60194,826.6 -116.18296,43.60172,826.6 -116.18317,43.60168,826.4799999999999 -116.18363,43.60147,826.4999999999999 -116.18389,43.60134,826.47 -116.18424,43.60113,826.27 -116.18436,43.60103,826.27 -116.18478,43.60063,826.19 -116.18505,43.60047,826.16 -116.1852,43.60044,826.16 -116.18576,43.60025,825.74 -116.18604,43.60024,825.65 -116.18635,43.60027,825.65 -116.18676,43.60038,825.58 -116.18675,43.60037,825.58 -116.18708,43.60053,825.4399999999999 -116.18734,43.60058,825.28 -116.18765,43.60067,824.5699999999999 -116.18801,43.60082,824.6200000000001 -116.18818,43.60097,824.9399999999999 -116.18837,43.60109,825 -116.18909,43.60138,824.5399999999998 -116.18945,43.60159,824.4699999999999 -116.19002,43.60186,824.08 -116.19024,43.60201,824.1 -116.19047,43.60221,824.35 -116.19061,43.6023,824.35 -116.19078,43.60236,824.45 -116.19105,43.60265,824.41 -116.19123,43.60277,824.35 -116.19137,43.60293,824.19 -116.19163,43.6031,824.2199999999999 -116.19204,43.60342,824.1 -116.19266,43.604,824.05 -116.19298,43.60423,823.2499999999999 -116.19315,43.60427,823.09 -116.19368,43.60467,823.0500000000001 -116.19409,43.60489,823.48 -116.19416,43.60497,823.6199999999999 -116.19432,43.60507,823.71 -116.19463,43.60518,823.63 -116.19544,43.6054,823.65 -116.19564,43.6055,823.6199999999999 -116.19632,43.605715,823.54 -116.197,43.60593,823.43 -116.19751,43.60604,823.36 -116.19804,43.6061,823.11 -116.19835,43.60611,823.09 -116.19884,43.60609,823.06 -116.199535,43.60603,822.86 -116.20023,43.60597,822.62 -116.20054,43.60597,822.2299999999999 -116.20116,43.6061,821.6600000000001 -116.20197,43.60633,821.32 -116.20226,43.60636,821.32 -116.20221,43.6064,821.4399999999999 -116.20242,43.6064,821.48 -116.20275,43.60636,821.5600000000001 -116.20324,43.60629,821.48 -116.20358,43.60631,821.39 -116.20409,43.60646,821.1599999999999 -116.20407,43.60645,821.1599999999999 -116.20444,43.60666,821.23 -116.20448,43.60672,821.23 -116.2044,43.60673,821.23 -116.20435,43.60676,821.23 -116.20431,43.60682,821.15 -116.20434,43.60688,821.15 -116.20417,43.60708,821.1400000000001 -116.2038,43.607685,821.38 -116.20343,43.60829,821.4299999999998 -116.2041,43.608505,821.1099999999999 -116.20477,43.60872,820.88</coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>0.000 KM</name>
+      <ExtendedData>
+        <SchemaData schemaUrl="#courseDataSchema">
+          <SimpleData name="distance">0.000</SimpleData>
+          <SimpleData name="lap">1</SimpleData>
+          <SimpleData name="segmentID">0.000-2.000_outbound</SimpleData>
+          <SimpleData name="direction">forward</SimpleData>
+          <SimpleData name="bearing">-62.00921103732764</SimpleData>
+          <SimpleData name="elevation">0</SimpleData>
+          <SimpleData name="grade">0</SimpleData>
+          <SimpleData name="latitude">43.60814</SimpleData>
+          <SimpleData name="longitude">-116.20476</SimpleData>
+          <SimpleData name="type">KM Marker</SimpleData>
+          <SimpleData name="projectedArrivalTime_MPRO">1784990496</SimpleData>
+          <SimpleData name="projectedArrivalTime_FPRO">1784991932</SimpleData>
+          <SimpleData name="heading">-62.01</SimpleData>
+          <SimpleData name="isTurnaround">false</SimpleData>
+          <SimpleData name="cleanSegmentID">0.000-2.625_evenSegment1</SimpleData>
+          <SimpleData name="cleanDirection">even</SimpleData>
+          <SimpleData name="cleanSegmentNumber">1</SimpleData>
+        </SchemaData>
+      </ExtendedData>
+      <Point>
+        <coordinates>-116.20476,43.60814,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>1.000 KM</name>
+      <ExtendedData>
+        <SchemaData schemaUrl="#courseDataSchema">
+          <SimpleData name="distance">1.000</SimpleData>
+          <SimpleData name="lap">1</SimpleData>
+          <SimpleData name="segmentID">0.000-2.000_outbound</SimpleData>
+          <SimpleData name="direction">forward</SimpleData>
+          <SimpleData name="bearing">-67.5726453164022</SimpleData>
+          <SimpleData name="elevation">0</SimpleData>
+          <SimpleData name="grade">0</SimpleData>
+          <SimpleData name="latitude">43.61171666028919</SimpleData>
+          <SimpleData name="longitude">-116.21405523649237</SimpleData>
+          <SimpleData name="type">KM Marker</SimpleData>
+          <SimpleData name="projectedArrivalTime_MPRO">1784990719</SimpleData>
+          <SimpleData name="projectedArrivalTime_FPRO">1784992184</SimpleData>
+          <SimpleData name="heading">-67.57</SimpleData>
+          <SimpleData name="isTurnaround">false</SimpleData>
+          <SimpleData name="cleanSegmentID">0.000-2.625_evenSegment1</SimpleData>
+          <SimpleData name="cleanDirection">even</SimpleData>
+          <SimpleData name="cleanSegmentNumber">1</SimpleData>
+        </SchemaData>
+      </ExtendedData>
+      <Point>
+        <coordinates>-116.21405523649237,43.61171666028919,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>2.000 KM</name>
+      <ExtendedData>
+        <SchemaData schemaUrl="#courseDataSchema">
+          <SimpleData name="distance">2.000</SimpleData>
+          <SimpleData name="lap">1</SimpleData>
+          <SimpleData name="segmentID">2.000-4.000_inbound</SimpleData>
+          <SimpleData name="direction">reverse</SimpleData>
+          <SimpleData name="bearing">124.11418524506988</SimpleData>
+          <SimpleData name="elevation">0</SimpleData>
+          <SimpleData name="grade">0</SimpleData>
+          <SimpleData name="latitude">43.61445169524039</SimpleData>
+          <SimpleData name="longitude">-116.22320940029077</SimpleData>
+          <SimpleData name="type">KM Marker</SimpleData>
+          <SimpleData name="projectedArrivalTime_MPRO">1784990942</SimpleData>
+          <SimpleData name="projectedArrivalTime_FPRO">1784992435</SimpleData>
+          <SimpleData name="heading">124.11</SimpleData>
+          <SimpleData name="isTurnaround">false</SimpleData>
+          <SimpleData name="cleanSegmentID">0.000-2.625_evenSegment1</SimpleData>
+          <SimpleData name="cleanDirection">even</SimpleData>
+          <SimpleData name="cleanSegmentNumber">1</SimpleData>
+        </SchemaData>
+      </ExtendedData>
+      <Point>
+        <coordinates>-116.22320940029077,43.61445169524039,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>3.000 KM</name>
+      <ExtendedData>
+        <SchemaData schemaUrl="#courseDataSchema">
+          <SimpleData name="distance">3.000</SimpleData>
+          <SimpleData name="lap">1</SimpleData>
+          <SimpleData name="segmentID">2.000-4.000_inbound</SimpleData>
+          <SimpleData name="direction">reverse</SimpleData>
+          <SimpleData name="bearing">122.83910444342598</SimpleData>
+          <SimpleData name="elevation">0</SimpleData>
+          <SimpleData name="grade">0</SimpleData>
+          <SimpleData name="latitude">43.61016269836878</SimpleData>
+          <SimpleData name="longitude">-116.21446558838213</SimpleData>
+          <SimpleData name="type">KM Marker</SimpleData>
+          <SimpleData name="projectedArrivalTime_MPRO">1784991165</SimpleData>
+          <SimpleData name="projectedArrivalTime_FPRO">1784992687</SimpleData>
+          <SimpleData name="heading">122.84</SimpleData>
+          <SimpleData name="isTurnaround">false</SimpleData>
+          <SimpleData name="cleanSegmentID">2.625-5.250_evenSegment2</SimpleData>
+          <SimpleData name="cleanDirection">even</SimpleData>
+          <SimpleData name="cleanSegmentNumber">2</SimpleData>
+        </SchemaData>
+      </ExtendedData>
+      <Point>
+        <coordinates>-116.21446558838213,43.61016269836878,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>4.000 KM</name>
+      <ExtendedData>
+        <SchemaData schemaUrl="#courseDataSchema">
+          <SimpleData name="distance">4.000</SimpleData>
+          <SimpleData name="lap">1</SimpleData>
+          <SimpleData name="segmentID">4.000-7.000_outbound</SimpleData>
+          <SimpleData name="direction">forward</SimpleData>
+          <SimpleData name="bearing">106.07828332661934</SimpleData>
+          <SimpleData name="elevation">0</SimpleData>
+          <SimpleData name="grade">0</SimpleData>
+          <SimpleData name="latitude">43.60566866108681</SimpleData>
+          <SimpleData name="longitude">-116.2048505069326</SimpleData>
+          <SimpleData name="type">KM Marker</SimpleData>
+          <SimpleData name="projectedArrivalTime_MPRO">1784991387</SimpleData>
+          <SimpleData name="projectedArrivalTime_FPRO">1784992938</SimpleData>
+          <SimpleData name="heading">106.08</SimpleData>
+          <SimpleData name="isTurnaround">false</SimpleData>
+          <SimpleData name="cleanSegmentID">2.625-5.250_evenSegment2</SimpleData>
+          <SimpleData name="cleanDirection">even</SimpleData>
+          <SimpleData name="cleanSegmentNumber">2</SimpleData>
+        </SchemaData>
+      </ExtendedData>
+      <Point>
+        <coordinates>-116.2048505069326,43.60566866108681,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>5.000 KM</name>
+      <ExtendedData>
+        <SchemaData schemaUrl="#courseDataSchema">
+          <SimpleData name="distance">5.000</SimpleData>
+          <SimpleData name="lap">1</SimpleData>
+          <SimpleData name="segmentID">4.000-7.000_outbound</SimpleData>
+          <SimpleData name="direction">forward</SimpleData>
+          <SimpleData name="bearing">113.14977259516037</SimpleData>
+          <SimpleData name="elevation">0</SimpleData>
+          <SimpleData name="grade">0</SimpleData>
+          <SimpleData name="latitude">43.60331120607647</SimpleData>
+          <SimpleData name="longitude">-116.19355795193513</SimpleData>
+          <SimpleData name="type">KM Marker</SimpleData>
+          <SimpleData name="projectedArrivalTime_MPRO">1784991610</SimpleData>
+          <SimpleData name="projectedArrivalTime_FPRO">1784993190</SimpleData>
+          <SimpleData name="heading">113.15</SimpleData>
+          <SimpleData name="isTurnaround">true</SimpleData>
+          <SimpleData name="cleanSegmentID">2.625-5.250_evenSegment2</SimpleData>
+          <SimpleData name="cleanDirection">even</SimpleData>
+          <SimpleData name="cleanSegmentNumber">2</SimpleData>
+        </SchemaData>
+      </ExtendedData>
+      <Point>
+        <coordinates>-116.19355795193513,43.60331120607647,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>6.000 KM</name>
+      <ExtendedData>
+        <SchemaData schemaUrl="#courseDataSchema">
+          <SimpleData name="distance">6.000</SimpleData>
+          <SimpleData name="lap">1</SimpleData>
+          <SimpleData name="segmentID">4.000-7.000_outbound</SimpleData>
+          <SimpleData name="direction">forward</SimpleData>
+          <SimpleData name="bearing">98.09161192611985</SimpleData>
+          <SimpleData name="elevation">0</SimpleData>
+          <SimpleData name="grade">0</SimpleData>
+          <SimpleData name="latitude">43.60036282099053</SimpleData>
+          <SimpleData name="longitude">-116.18403686362231</SimpleData>
+          <SimpleData name="type">KM Marker</SimpleData>
+          <SimpleData name="projectedArrivalTime_MPRO">1784991833</SimpleData>
+          <SimpleData name="projectedArrivalTime_FPRO">1784993441</SimpleData>
+          <SimpleData name="heading">98.09</SimpleData>
+          <SimpleData name="isTurnaround">false</SimpleData>
+          <SimpleData name="cleanSegmentID">5.250-7.875_evenSegment3</SimpleData>
+          <SimpleData name="cleanDirection">even</SimpleData>
+          <SimpleData name="cleanSegmentNumber">3</SimpleData>
+        </SchemaData>
+      </ExtendedData>
+      <Point>
+        <coordinates>-116.18403686362231,43.60036282099053,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>7.000 KM</name>
+      <ExtendedData>
+        <SchemaData schemaUrl="#courseDataSchema">
+          <SimpleData name="distance">7.000</SimpleData>
+          <SimpleData name="lap">1</SimpleData>
+          <SimpleData name="segmentID">7.000-10.000_inbound</SimpleData>
+          <SimpleData name="direction">reverse</SimpleData>
+          <SimpleData name="bearing">-54.07848899059594</SimpleData>
+          <SimpleData name="elevation">0</SimpleData>
+          <SimpleData name="grade">0</SimpleData>
+          <SimpleData name="latitude">43.59942313138657</SimpleData>
+          <SimpleData name="longitude">-116.17491344240604</SimpleData>
+          <SimpleData name="type">KM Marker</SimpleData>
+          <SimpleData name="projectedArrivalTime_MPRO">1784992056</SimpleData>
+          <SimpleData name="projectedArrivalTime_FPRO">1784993693</SimpleData>
+          <SimpleData name="heading">-54.08</SimpleData>
+          <SimpleData name="isTurnaround">false</SimpleData>
+          <SimpleData name="cleanSegmentID">5.250-7.875_evenSegment3</SimpleData>
+          <SimpleData name="cleanDirection">even</SimpleData>
+          <SimpleData name="cleanSegmentNumber">3</SimpleData>
+        </SchemaData>
+      </ExtendedData>
+      <Point>
+        <coordinates>-116.17491344240604,43.59942313138657,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>8.000 KM</name>
+      <ExtendedData>
+        <SchemaData schemaUrl="#courseDataSchema">
+          <SimpleData name="distance">8.000</SimpleData>
+          <SimpleData name="lap">1</SimpleData>
+          <SimpleData name="segmentID">7.000-10.000_inbound</SimpleData>
+          <SimpleData name="direction">reverse</SimpleData>
+          <SimpleData name="bearing">-89.17327581892144</SimpleData>
+          <SimpleData name="elevation">0</SimpleData>
+          <SimpleData name="grade">0</SimpleData>
+          <SimpleData name="latitude">43.60125750537591</SimpleData>
+          <SimpleData name="longitude">-116.17841014386201</SimpleData>
+          <SimpleData name="type">KM Marker</SimpleData>
+          <SimpleData name="projectedArrivalTime_MPRO">1784992279</SimpleData>
+          <SimpleData name="projectedArrivalTime_FPRO">1784993944</SimpleData>
+          <SimpleData name="heading">-89.17</SimpleData>
+          <SimpleData name="isTurnaround">true</SimpleData>
+          <SimpleData name="cleanSegmentID">7.875-10.500_evenSegment4</SimpleData>
+          <SimpleData name="cleanDirection">even</SimpleData>
+          <SimpleData name="cleanSegmentNumber">4</SimpleData>
+        </SchemaData>
+      </ExtendedData>
+      <Point>
+        <coordinates>-116.17841014386201,43.60125750537591,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>9.000 KM</name>
+      <ExtendedData>
+        <SchemaData schemaUrl="#courseDataSchema">
+          <SimpleData name="distance">9.000</SimpleData>
+          <SimpleData name="lap">1</SimpleData>
+          <SimpleData name="segmentID">7.000-10.000_inbound</SimpleData>
+          <SimpleData name="direction">reverse</SimpleData>
+          <SimpleData name="bearing">-56.91154204661159</SimpleData>
+          <SimpleData name="elevation">0</SimpleData>
+          <SimpleData name="grade">0</SimpleData>
+          <SimpleData name="latitude">43.6013683079388</SimpleData>
+          <SimpleData name="longitude">-116.18906097108291</SimpleData>
+          <SimpleData name="type">KM Marker</SimpleData>
+          <SimpleData name="projectedArrivalTime_MPRO">1784992502</SimpleData>
+          <SimpleData name="projectedArrivalTime_FPRO">1784994196</SimpleData>
+          <SimpleData name="heading">-56.91</SimpleData>
+          <SimpleData name="isTurnaround">false</SimpleData>
+          <SimpleData name="cleanSegmentID">7.875-10.500_evenSegment4</SimpleData>
+          <SimpleData name="cleanDirection">even</SimpleData>
+          <SimpleData name="cleanSegmentNumber">4</SimpleData>
+        </SchemaData>
+      </ExtendedData>
+      <Point>
+        <coordinates>-116.18906097108291,43.6013683079388,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>10.000 KM</name>
+      <ExtendedData>
+        <SchemaData schemaUrl="#courseDataSchema">
+          <SimpleData name="distance">10.000</SimpleData>
+          <SimpleData name="lap">1</SimpleData>
+          <SimpleData name="segmentID">10.000-12.000_outbound</SimpleData>
+          <SimpleData name="direction">forward</SimpleData>
+          <SimpleData name="bearing">-62.77050858764027</SimpleData>
+          <SimpleData name="elevation">0</SimpleData>
+          <SimpleData name="grade">0</SimpleData>
+          <SimpleData name="latitude">43.60607327678887</SimpleData>
+          <SimpleData name="longitude">-116.19903371557047</SimpleData>
+          <SimpleData name="type">KM Marker</SimpleData>
+          <SimpleData name="projectedArrivalTime_MPRO">1784992725</SimpleData>
+          <SimpleData name="projectedArrivalTime_FPRO">1784994447</SimpleData>
+          <SimpleData name="heading">-62.77</SimpleData>
+          <SimpleData name="isTurnaround">false</SimpleData>
+          <SimpleData name="cleanSegmentID">7.875-10.500_evenSegment4</SimpleData>
+          <SimpleData name="cleanDirection">even</SimpleData>
+          <SimpleData name="cleanSegmentNumber">4</SimpleData>
+        </SchemaData>
+      </ExtendedData>
+      <Point>
+        <coordinates>-116.19903371557047,43.60607327678887,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>11.000 KM</name>
+      <ExtendedData>
+        <SchemaData schemaUrl="#courseDataSchema">
+          <SimpleData name="distance">11.000</SimpleData>
+          <SimpleData name="lap">1</SimpleData>
+          <SimpleData name="segmentID">10.000-12.000_outbound</SimpleData>
+          <SimpleData name="direction">forward</SimpleData>
+          <SimpleData name="bearing">-59.46484281559225</SimpleData>
+          <SimpleData name="elevation">0</SimpleData>
+          <SimpleData name="grade">0</SimpleData>
+          <SimpleData name="latitude">43.609894915988036</SimpleData>
+          <SimpleData name="longitude">-116.20929207259384</SimpleData>
+          <SimpleData name="type">KM Marker</SimpleData>
+          <SimpleData name="projectedArrivalTime_MPRO">1784992948</SimpleData>
+          <SimpleData name="projectedArrivalTime_FPRO">1784994699</SimpleData>
+          <SimpleData name="heading">-59.46</SimpleData>
+          <SimpleData name="isTurnaround">false</SimpleData>
+          <SimpleData name="cleanSegmentID">10.500-13.125_evenSegment5</SimpleData>
+          <SimpleData name="cleanDirection">even</SimpleData>
+          <SimpleData name="cleanSegmentNumber">5</SimpleData>
+        </SchemaData>
+      </ExtendedData>
+      <Point>
+        <coordinates>-116.20929207259384,43.609894915988036,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>12.000 KM</name>
+      <ExtendedData>
+        <SchemaData schemaUrl="#courseDataSchema">
+          <SimpleData name="distance">12.000</SimpleData>
+          <SimpleData name="lap">1</SimpleData>
+          <SimpleData name="segmentID">12.000-15.000_inbound</SimpleData>
+          <SimpleData name="direction">reverse</SimpleData>
+          <SimpleData name="bearing">160.81573827954935</SimpleData>
+          <SimpleData name="elevation">0</SimpleData>
+          <SimpleData name="grade">0</SimpleData>
+          <SimpleData name="latitude">43.614333103977096</SimpleData>
+          <SimpleData name="longitude">-116.21968543187653</SimpleData>
+          <SimpleData name="type">KM Marker</SimpleData>
+          <SimpleData name="projectedArrivalTime_MPRO">1784993170</SimpleData>
+          <SimpleData name="projectedArrivalTime_FPRO">1784994951</SimpleData>
+          <SimpleData name="heading">160.82</SimpleData>
+          <SimpleData name="isTurnaround">false</SimpleData>
+          <SimpleData name="cleanSegmentID">10.500-13.125_evenSegment5</SimpleData>
+          <SimpleData name="cleanDirection">even</SimpleData>
+          <SimpleData name="cleanSegmentNumber">5</SimpleData>
+        </SchemaData>
+      </ExtendedData>
+      <Point>
+        <coordinates>-116.21968543187653,43.614333103977096,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>13.000 KM</name>
+      <ExtendedData>
+        <SchemaData schemaUrl="#courseDataSchema">
+          <SimpleData name="distance">13.000</SimpleData>
+          <SimpleData name="lap">1</SimpleData>
+          <SimpleData name="segmentID">12.000-15.000_inbound</SimpleData>
+          <SimpleData name="direction">reverse</SimpleData>
+          <SimpleData name="bearing">117.46846916071593</SimpleData>
+          <SimpleData name="elevation">0</SimpleData>
+          <SimpleData name="grade">0</SimpleData>
+          <SimpleData name="latitude">43.61211963653613</SimpleData>
+          <SimpleData name="longitude">-116.2186217579789</SimpleData>
+          <SimpleData name="type">KM Marker</SimpleData>
+          <SimpleData name="projectedArrivalTime_MPRO">1784993393</SimpleData>
+          <SimpleData name="projectedArrivalTime_FPRO">1784995202</SimpleData>
+          <SimpleData name="heading">117.47</SimpleData>
+          <SimpleData name="isTurnaround">true</SimpleData>
+          <SimpleData name="cleanSegmentID">10.500-13.125_evenSegment5</SimpleData>
+          <SimpleData name="cleanDirection">even</SimpleData>
+          <SimpleData name="cleanSegmentNumber">5</SimpleData>
+        </SchemaData>
+      </ExtendedData>
+      <Point>
+        <coordinates>-116.2186217579789,43.61211963653613,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>14.000 KM</name>
+      <ExtendedData>
+        <SchemaData schemaUrl="#courseDataSchema">
+          <SimpleData name="distance">14.000</SimpleData>
+          <SimpleData name="lap">1</SimpleData>
+          <SimpleData name="segmentID">12.000-15.000_inbound</SimpleData>
+          <SimpleData name="direction">reverse</SimpleData>
+          <SimpleData name="bearing">113.18878343871016</SimpleData>
+          <SimpleData name="elevation">0</SimpleData>
+          <SimpleData name="grade">0</SimpleData>
+          <SimpleData name="latitude">43.608403123184296</SimpleData>
+          <SimpleData name="longitude">-116.20874959863903</SimpleData>
+          <SimpleData name="type">KM Marker</SimpleData>
+          <SimpleData name="projectedArrivalTime_MPRO">1784993616</SimpleData>
+          <SimpleData name="projectedArrivalTime_FPRO">1784995454</SimpleData>
+          <SimpleData name="heading">113.19</SimpleData>
+          <SimpleData name="isTurnaround">false</SimpleData>
+          <SimpleData name="cleanSegmentID">13.125-15.750_evenSegment6</SimpleData>
+          <SimpleData name="cleanDirection">even</SimpleData>
+          <SimpleData name="cleanSegmentNumber">6</SimpleData>
+        </SchemaData>
+      </ExtendedData>
+      <Point>
+        <coordinates>-116.20874959863903,43.608403123184296,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>15.000 KM</name>
+      <ExtendedData>
+        <SchemaData schemaUrl="#courseDataSchema">
+          <SimpleData name="distance">15.000</SimpleData>
+          <SimpleData name="lap">1</SimpleData>
+          <SimpleData name="segmentID">15.000-18.000_outbound</SimpleData>
+          <SimpleData name="direction">forward</SimpleData>
+          <SimpleData name="bearing">126.71167228232017</SimpleData>
+          <SimpleData name="elevation">0</SimpleData>
+          <SimpleData name="grade">0</SimpleData>
+          <SimpleData name="latitude">43.60515444879261</SimpleData>
+          <SimpleData name="longitude">-116.19827783134451</SimpleData>
+          <SimpleData name="type">KM Marker</SimpleData>
+          <SimpleData name="projectedArrivalTime_MPRO">1784993839</SimpleData>
+          <SimpleData name="projectedArrivalTime_FPRO">1784995705</SimpleData>
+          <SimpleData name="heading">126.71</SimpleData>
+          <SimpleData name="isTurnaround">false</SimpleData>
+          <SimpleData name="cleanSegmentID">13.125-15.750_evenSegment6</SimpleData>
+          <SimpleData name="cleanDirection">even</SimpleData>
+          <SimpleData name="cleanSegmentNumber">6</SimpleData>
+        </SchemaData>
+      </ExtendedData>
+      <Point>
+        <coordinates>-116.19827783134451,43.60515444879261,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>16.000 KM</name>
+      <ExtendedData>
+        <SchemaData schemaUrl="#courseDataSchema">
+          <SimpleData name="distance">16.000</SimpleData>
+          <SimpleData name="lap">1</SimpleData>
+          <SimpleData name="segmentID">15.000-18.000_outbound</SimpleData>
+          <SimpleData name="direction">forward</SimpleData>
+          <SimpleData name="bearing">92.61444294858234</SimpleData>
+          <SimpleData name="elevation">0</SimpleData>
+          <SimpleData name="grade">0</SimpleData>
+          <SimpleData name="latitude">43.599982496039274</SimpleData>
+          <SimpleData name="longitude">-116.18870107201947</SimpleData>
+          <SimpleData name="type">KM Marker</SimpleData>
+          <SimpleData name="projectedArrivalTime_MPRO">1784994062</SimpleData>
+          <SimpleData name="projectedArrivalTime_FPRO">1784995957</SimpleData>
+          <SimpleData name="heading">92.61</SimpleData>
+          <SimpleData name="isTurnaround">true</SimpleData>
+          <SimpleData name="cleanSegmentID">15.750-18.375_evenSegment7</SimpleData>
+          <SimpleData name="cleanDirection">even</SimpleData>
+          <SimpleData name="cleanSegmentNumber">7</SimpleData>
+        </SchemaData>
+      </ExtendedData>
+      <Point>
+        <coordinates>-116.18870107201947,43.599982496039274,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>17.000 KM</name>
+      <ExtendedData>
+        <SchemaData schemaUrl="#courseDataSchema">
+          <SimpleData name="distance">17.000</SimpleData>
+          <SimpleData name="lap">1</SimpleData>
+          <SimpleData name="segmentID">15.000-18.000_outbound</SimpleData>
+          <SimpleData name="direction">forward</SimpleData>
+          <SimpleData name="bearing">32.59371615883719</SimpleData>
+          <SimpleData name="elevation">0</SimpleData>
+          <SimpleData name="grade">0</SimpleData>
+          <SimpleData name="latitude">43.59962698851542</SimpleData>
+          <SimpleData name="longitude">-116.17796532428027</SimpleData>
+          <SimpleData name="type">KM Marker</SimpleData>
+          <SimpleData name="projectedArrivalTime_MPRO">1784994285</SimpleData>
+          <SimpleData name="projectedArrivalTime_FPRO">1784996208</SimpleData>
+          <SimpleData name="heading">32.59</SimpleData>
+          <SimpleData name="isTurnaround">false</SimpleData>
+          <SimpleData name="cleanSegmentID">15.750-18.375_evenSegment7</SimpleData>
+          <SimpleData name="cleanDirection">even</SimpleData>
+          <SimpleData name="cleanSegmentNumber">7</SimpleData>
+        </SchemaData>
+      </ExtendedData>
+      <Point>
+        <coordinates>-116.17796532428027,43.59962698851542,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>18.000 KM</name>
+      <ExtendedData>
+        <SchemaData schemaUrl="#courseDataSchema">
+          <SimpleData name="distance">18.000</SimpleData>
+          <SimpleData name="lap">1</SimpleData>
+          <SimpleData name="segmentID">18.000-20.000_inbound</SimpleData>
+          <SimpleData name="direction">reverse</SimpleData>
+          <SimpleData name="bearing">-97.19436208150421</SimpleData>
+          <SimpleData name="elevation">0</SimpleData>
+          <SimpleData name="grade">0</SimpleData>
+          <SimpleData name="latitude">43.60139630961711</SimpleData>
+          <SimpleData name="longitude">-116.17640314301865</SimpleData>
+          <SimpleData name="type">KM Marker</SimpleData>
+          <SimpleData name="projectedArrivalTime_MPRO">1784994508</SimpleData>
+          <SimpleData name="projectedArrivalTime_FPRO">1784996460</SimpleData>
+          <SimpleData name="heading">-97.19</SimpleData>
+          <SimpleData name="isTurnaround">false</SimpleData>
+          <SimpleData name="cleanSegmentID">15.750-18.375_evenSegment7</SimpleData>
+          <SimpleData name="cleanDirection">even</SimpleData>
+          <SimpleData name="cleanSegmentNumber">7</SimpleData>
+        </SchemaData>
+      </ExtendedData>
+      <Point>
+        <coordinates>-116.17640314301865,43.60139630961711,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>19.000 KM</name>
+      <ExtendedData>
+        <SchemaData schemaUrl="#courseDataSchema">
+          <SimpleData name="distance">19.000</SimpleData>
+          <SimpleData name="lap">1</SimpleData>
+          <SimpleData name="segmentID">18.000-20.000_inbound</SimpleData>
+          <SimpleData name="direction">reverse</SimpleData>
+          <SimpleData name="bearing">-52.58453593665135</SimpleData>
+          <SimpleData name="elevation">0</SimpleData>
+          <SimpleData name="grade">0</SimpleData>
+          <SimpleData name="latitude">43.600437320397006</SimpleData>
+          <SimpleData name="longitude">-116.1868888478664</SimpleData>
+          <SimpleData name="type">KM Marker</SimpleData>
+          <SimpleData name="projectedArrivalTime_MPRO">1784994731</SimpleData>
+          <SimpleData name="projectedArrivalTime_FPRO">1784996711</SimpleData>
+          <SimpleData name="heading">-52.58</SimpleData>
+          <SimpleData name="isTurnaround">false</SimpleData>
+          <SimpleData name="cleanSegmentID">18.375-21.000_evenSegment8</SimpleData>
+          <SimpleData name="cleanDirection">even</SimpleData>
+          <SimpleData name="cleanSegmentNumber">8</SimpleData>
+        </SchemaData>
+      </ExtendedData>
+      <Point>
+        <coordinates>-116.1868888478664,43.600437320397006,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>20.000 KM</name>
+      <ExtendedData>
+        <SchemaData schemaUrl="#courseDataSchema">
+          <SimpleData name="distance">20.000</SimpleData>
+          <SimpleData name="lap">1</SimpleData>
+          <SimpleData name="segmentID">20.000-21.000_straight</SimpleData>
+          <SimpleData name="direction">straight</SimpleData>
+          <SimpleData name="bearing">-63.7699589843681</SimpleData>
+          <SimpleData name="elevation">0</SimpleData>
+          <SimpleData name="grade">0</SimpleData>
+          <SimpleData name="latitude">43.605786694157814</SimpleData>
+          <SimpleData name="longitude">-116.19654675165859</SimpleData>
+          <SimpleData name="type">KM Marker</SimpleData>
+          <SimpleData name="projectedArrivalTime_MPRO">1784994953</SimpleData>
+          <SimpleData name="projectedArrivalTime_FPRO">1784996963</SimpleData>
+          <SimpleData name="heading">-63.77</SimpleData>
+          <SimpleData name="isTurnaround">false</SimpleData>
+          <SimpleData name="cleanSegmentID">18.375-21.000_evenSegment8</SimpleData>
+          <SimpleData name="cleanDirection">even</SimpleData>
+          <SimpleData name="cleanSegmentNumber">8</SimpleData>
+        </SchemaData>
+      </ExtendedData>
+      <Point>
+        <coordinates>-116.19654675165859,43.605786694157814,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>21.000 KM</name>
+      <ExtendedData>
+        <SchemaData schemaUrl="#courseDataSchema">
+          <SimpleData name="distance">21.000</SimpleData>
+          <SimpleData name="lap">1</SimpleData>
+          <SimpleData name="segmentID">20.000-21.000_straight</SimpleData>
+          <SimpleData name="direction">straight</SimpleData>
+          <SimpleData name="bearing">0</SimpleData>
+          <SimpleData name="elevation">0</SimpleData>
+          <SimpleData name="grade">0</SimpleData>
+          <SimpleData name="latitude">43.608719112752716</SimpleData>
+          <SimpleData name="longitude">-116.204767235055</SimpleData>
+          <SimpleData name="type">KM Marker</SimpleData>
+          <SimpleData name="projectedArrivalTime_MPRO">1784995176</SimpleData>
+          <SimpleData name="projectedArrivalTime_FPRO">1784997214</SimpleData>
+          <SimpleData name="heading">-63.77</SimpleData>
+          <SimpleData name="isTurnaround">false</SimpleData>
+          <SimpleData name="cleanSegmentID">18.375-21.000_evenSegment8</SimpleData>
+          <SimpleData name="cleanDirection">even</SimpleData>
+          <SimpleData name="cleanSegmentNumber">8</SimpleData>
+        </SchemaData>
+      </ExtendedData>
+      <Point>
+        <coordinates>-116.204767235055,43.608719112752716,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>4.950 KM Calculated Turnaround</name>
+      <ExtendedData>
+        <SchemaData schemaUrl="#courseDataSchema">
+          <SimpleData name="distance">4.950</SimpleData>
+          <SimpleData name="lap">1</SimpleData>
+          <SimpleData name="segmentID">4.000-7.000_outbound</SimpleData>
+          <SimpleData name="direction">forward</SimpleData>
+          <SimpleData name="bearing">127.42</SimpleData>
+          <SimpleData name="elevation">0</SimpleData>
+          <SimpleData name="grade">0</SimpleData>
+          <SimpleData name="latitude">43.603621551251585</SimpleData>
+          <SimpleData name="longitude">-116.19400591838703</SimpleData>
+          <SimpleData name="heading">133.73</SimpleData>
+          <SimpleData name="isTurnaround">true</SimpleData>
+          <SimpleData name="isCalculatedTurnaround">true</SimpleData>
+          <SimpleData name="curvature">6.31</SimpleData>
+          <SimpleData name="projectedArrivalTime_MPRO">1784991599</SimpleData>
+          <SimpleData name="projectedArrivalTime_FPRO">1784993177</SimpleData>
+          <SimpleData name="cleanSegmentID">2.625-5.250_evenSegment2</SimpleData>
+          <SimpleData name="cleanDirection">even</SimpleData>
+          <SimpleData name="cleanSegmentNumber">2</SimpleData>
+        </SchemaData>
+      </ExtendedData>
+      <Point>
+        <coordinates>-116.19400591838703,43.603621551251585,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>7.800 KM Calculated Turnaround</name>
+      <ExtendedData>
+        <SchemaData schemaUrl="#courseDataSchema">
+          <SimpleData name="distance">7.800</SimpleData>
+          <SimpleData name="lap">1</SimpleData>
+          <SimpleData name="segmentID">7.000-10.000_inbound</SimpleData>
+          <SimpleData name="direction">reverse</SimpleData>
+          <SimpleData name="bearing">-54.03</SimpleData>
+          <SimpleData name="elevation">0</SimpleData>
+          <SimpleData name="grade">0</SimpleData>
+          <SimpleData name="latitude">43.60141795285058</SimpleData>
+          <SimpleData name="longitude">-116.17646665325145</SimpleData>
+          <SimpleData name="heading">-139.79</SimpleData>
+          <SimpleData name="isTurnaround">true</SimpleData>
+          <SimpleData name="isCalculatedTurnaround">true</SimpleData>
+          <SimpleData name="curvature">85.75</SimpleData>
+          <SimpleData name="projectedArrivalTime_MPRO">1784992234</SimpleData>
+          <SimpleData name="projectedArrivalTime_FPRO">1784993894</SimpleData>
+          <SimpleData name="cleanSegmentID">5.250-7.875_evenSegment3</SimpleData>
+          <SimpleData name="cleanDirection">even</SimpleData>
+          <SimpleData name="cleanSegmentNumber">3</SimpleData>
+        </SchemaData>
+      </ExtendedData>
+      <Point>
+        <coordinates>-116.17646665325145,43.60141795285058,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>12.850 KM Calculated Turnaround</name>
+      <ExtendedData>
+        <SchemaData schemaUrl="#courseDataSchema">
+          <SimpleData name="distance">12.850</SimpleData>
+          <SimpleData name="lap">1</SimpleData>
+          <SimpleData name="segmentID">12.000-15.000_inbound</SimpleData>
+          <SimpleData name="direction">reverse</SimpleData>
+          <SimpleData name="bearing">167.06</SimpleData>
+          <SimpleData name="elevation">0</SimpleData>
+          <SimpleData name="grade">0</SimpleData>
+          <SimpleData name="latitude">43.61281623447169</SimpleData>
+          <SimpleData name="longitude">-116.22005594701803</SimpleData>
+          <SimpleData name="heading">135.11</SimpleData>
+          <SimpleData name="isTurnaround">true</SimpleData>
+          <SimpleData name="isCalculatedTurnaround">true</SimpleData>
+          <SimpleData name="curvature">31.95</SimpleData>
+          <SimpleData name="projectedArrivalTime_MPRO">1784993360</SimpleData>
+          <SimpleData name="projectedArrivalTime_FPRO">1784995164</SimpleData>
+          <SimpleData name="cleanSegmentID">10.500-13.125_evenSegment5</SimpleData>
+          <SimpleData name="cleanDirection">even</SimpleData>
+          <SimpleData name="cleanSegmentNumber">5</SimpleData>
+        </SchemaData>
+      </ExtendedData>
+      <Point>
+        <coordinates>-116.22005594701803,43.61281623447169,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>15.800 KM Calculated Turnaround</name>
+      <ExtendedData>
+        <SchemaData schemaUrl="#courseDataSchema">
+          <SimpleData name="distance">15.800</SimpleData>
+          <SimpleData name="lap">1</SimpleData>
+          <SimpleData name="segmentID">15.000-18.000_outbound</SimpleData>
+          <SimpleData name="direction">forward</SimpleData>
+          <SimpleData name="bearing">97.76</SimpleData>
+          <SimpleData name="elevation">0</SimpleData>
+          <SimpleData name="grade">0</SimpleData>
+          <SimpleData name="latitude">43.601315304760654</SimpleData>
+          <SimpleData name="longitude">-116.19030120069117</SimpleData>
+          <SimpleData name="heading">133.79</SimpleData>
+          <SimpleData name="isTurnaround">true</SimpleData>
+          <SimpleData name="isCalculatedTurnaround">true</SimpleData>
+          <SimpleData name="curvature">36.03</SimpleData>
+          <SimpleData name="projectedArrivalTime_MPRO">1784994017</SimpleData>
+          <SimpleData name="projectedArrivalTime_FPRO">1784995906</SimpleData>
+          <SimpleData name="cleanSegmentID">15.750-18.375_evenSegment7</SimpleData>
+          <SimpleData name="cleanDirection">even</SimpleData>
+          <SimpleData name="cleanSegmentNumber">7</SimpleData>
+        </SchemaData>
+      </ExtendedData>
+      <Point>
+        <coordinates>-116.19030120069117,43.601315304760654,0</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>
